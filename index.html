@@ -1,0 +1,64 @@
+<!-- Csillag Viktória
+2026.01.01 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="./script.js" defer></script>
+</head>
+
+<body>
+    <script>
+
+        let celsius = prompt("Kérlek, add meg a hőmérsékletet Celsius-fokban:");
+
+
+        celsius = Number(celsius);
+
+
+        if (isNaN(celsius)) {
+            console.log("Hiba: Kérlek, érvényes számot adj meg!");
+        } else {
+            let kategoria;
+
+            if (celsius < 0) {
+                kategoria = "hideg";
+            } else if (celsius >= 0 && celsius <= 15) {
+                kategoria = "hűvös";
+            } else if (celsius >= 16 && celsius <= 25) {
+                kategoria = "kellemes";
+            } else {
+                kategoria = "meleg";
+            }
+
+
+            console.log("A megadott hőmérséklet (" + celsius + "°C) alapján az idő: " + kategoria);
+        }
+
+        let szam = prompt("Kérlek adj meg egy számot!");
+        if (isNaN(szam)) {
+            console.log("Hiba: Kérlek, érvényes számot adj meg!");
+        } else {
+            console.log("A " + szam + "szám szorzótáblája:");
+            for (let i = 1; i <= 10; i++) {
+                console.log(szam + " x " + i + " = " + (szam*i));
+            }
+        }
+
+        let szoveg = prompt("kérlek adj meg egy szöveget");
+
+        console.log("A szöveg hossza " + szoveg.length + " karakter.");
+        if (szoveg.length > 10) 
+            console.log("A szöveg hosszabb 10 karakternél");
+        else
+            console.log("A szöveg rövidebb 10 karakternél"); 
+ </script>
+   <button id="gomb" onclick="gombnyomas">Gomb</button>
+   <div id="lista"></div>
+   <br/>
+   <button id="szamlalo" onclick="gombnyomas">Számláló</button>
+   <input id="ertek" type="tel" disabled="true"></input>
+</body>
+</html>
